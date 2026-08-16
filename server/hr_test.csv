@@ -1,0 +1,6 @@
+employee_name,salary,department,joining_date,performance,manager
+Alice,80000,Engineering,2021-05-12,Excellent,John
+Bob,70000,Sales,2022-01-10,Good,Jane
+Charlie,90000,Engineering,2020-03-15,Outstanding,John
+Diana,65000,HR,2023-06-01,Needs Attention,Jane
+Eva,75000,Marketing,2021-11-20,Good,Bob
