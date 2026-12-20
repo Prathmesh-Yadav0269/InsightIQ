@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "author": "Prathmesh Yadav",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Prathmesh-Yadav0269/InsightIQ.git"
+  },
   "type": "module",
   "main": "src/server.js",
   "scripts": {

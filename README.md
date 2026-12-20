@@ -100,4 +100,13 @@ Make sure you have [Node.js](https://nodejs.org/) installed (v18+ recommended) a
 - Download the generated PDF to inspect the cover section, data quality metrics, column profiling matrix, and AI consulting diagnosis.
 - Test report management: download and delete previous reports from the archive table.
 
+---
+
+## Project Ownership & Maintenance
+
+- **Current Owner & Maintainer**: Prathmesh Yadav
+- **Repository**: [https://github.com/Prathmesh-Yadav0269/InsightIQ](https://github.com/Prathmesh-Yadav0269/InsightIQ)
+
+*Historical Git commit authorship is preserved for accurate provenance.*
+
 
