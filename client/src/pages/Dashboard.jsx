@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   TrendingUp,
@@ -9,7 +9,6 @@ import {
   PlusCircle,
   MessageSquare,
   Sparkles,
-  DollarSign,
   Layers,
   FileText,
   ShieldCheck,
@@ -31,7 +30,6 @@ import DashboardLayout from '../components/layout/DashboardLayout';
 import PageHeader from '../components/common/PageHeader';
 import KPICard from '../components/cards/KPICard';
 import DatasetCard from '../components/cards/DatasetCard';
-import HealthScoreCard from '../components/cards/HealthScoreCard';
 import Button from '../components/common/Button';
 import datasetService from '../services/datasetService';
 import insightService from '../services/insightService';
@@ -59,7 +57,7 @@ const Dashboard = () => {
               if (insightRes.success && insightRes.data) {
                 setLatestInsight(insightRes.data);
               }
-            } catch (insErr) {
+            } catch {
               // No saved insight yet, keep null
               setLatestInsight(null);
             }

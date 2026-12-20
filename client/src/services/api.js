@@ -34,7 +34,15 @@ api.interceptors.response.use(
       }
     }
     
-    const message = error.response?.data?.message || error.message || 'API request failed';
+    const data = error.response?.data;
+    const validationMsg = Array.isArray(data?.errors) ? data.errors[0]?.message : null;
+    const message =
+      validationMsg ||
+      data?.message ||
+      (!error.response
+        ? 'Cannot reach the server. Please verify the backend service and MongoDB are running.'
+        : error.message) ||
+      'API request failed';
     return Promise.reject(new Error(message));
   }
 );
@@ -48,7 +56,7 @@ export const apiRequest = async (endpoint, options = {}) => {
   if (typeof data === 'string') {
     try {
       data = JSON.parse(data);
-    } catch (e) {
+    } catch {
       // Keep string if not parseable
     }
   }

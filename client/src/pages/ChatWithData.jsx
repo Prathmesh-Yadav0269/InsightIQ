@@ -1,11 +1,10 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
   MessageSquareCode,
   Send,
   Database,
   Terminal,
-  Sparkles,
   FileSpreadsheet,
   AlertCircle,
   BrainCircuit,
@@ -13,7 +12,7 @@ import {
   RefreshCw,
   ChevronRight,
   ArrowLeft,
-  Lightbulb,
+  ArrowRight,
   AlertTriangle
 } from 'lucide-react';
 
@@ -32,7 +31,7 @@ const ChatWithData = () => {
   const [inputValue, setInputValue] = useState('');
   const [isLoading, setIsLoading] = useState(true);
   const [isTyping, setIsTyping] = useState(false);
-  const [error, setError] = useState('');
+  const [, setError] = useState('');
   const chatBottomRef = useRef(null);
 
   const suggestedQuestions = [
@@ -137,14 +136,6 @@ const ChatWithData = () => {
     } finally {
       setIsTyping(false);
     }
-  };
-
-  const formatSize = (bytes) => {
-    if (!bytes) return '0 Bytes';
-    const k = 1024;
-    const sizes = ['Bytes', 'KB', 'MB'];
-    const i = Math.floor(Math.log(bytes) / Math.log(k));
-    return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
   };
 
   // Extract model name from the last assistant message

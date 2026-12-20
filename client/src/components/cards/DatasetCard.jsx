@@ -1,5 +1,4 @@
-import React from 'react';
-import { Database, FileSpreadsheet, Calendar, HardDrive, ShieldCheck } from 'lucide-react';
+import { Database, FileSpreadsheet, Calendar, HardDrive } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 const DatasetCard = ({ dataset }) => {

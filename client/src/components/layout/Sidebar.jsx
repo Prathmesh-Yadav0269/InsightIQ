@@ -1,4 +1,3 @@
-import React from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard,
@@ -100,7 +99,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
             <span>Exit Dashboard</span>
           </button>
           <div className="mt-3 text-[10px] text-slate-500 text-center font-medium">
-            InsightIQ © 2026 • Made by Prathmesh & Sakshi
+            InsightIQ © 2026 • Made by Prathmesh Yadav
           </div>
         </div>
       </aside>

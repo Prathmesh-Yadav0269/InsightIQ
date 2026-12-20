@@ -1,4 +1,3 @@
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   BrainCircuit,
@@ -11,8 +10,7 @@ import {
   AlertTriangle,
   Zap,
   BarChart3,
-  XCircle,
-  CheckCircle2
+  XCircle
 } from 'lucide-react';
 import Button from '../components/common/Button';
 
@@ -256,7 +254,7 @@ const LandingPage = () => {
             InsightIQ • AI Operations Consultant
           </div>
           <div className="text-slate-600">
-            Made by Prathmesh & Sakshi
+            Made by Prathmesh Yadav
           </div>
         </div>
       </footer>

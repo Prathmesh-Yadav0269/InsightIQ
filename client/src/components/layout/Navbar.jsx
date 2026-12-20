@@ -1,5 +1,4 @@
-import React from 'react';
-import { Menu, Bell, User, ChevronDown } from 'lucide-react';
+import { Menu, Bell, ChevronDown } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import authService from '../../services/authService';
 

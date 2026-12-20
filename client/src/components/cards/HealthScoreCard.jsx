@@ -1,5 +1,4 @@
-import React from 'react';
-import { ShieldCheck, HelpCircle } from 'lucide-react';
+import { ShieldCheck } from 'lucide-react';
 
 const HealthScoreCard = ({ overallScore = 84, breakdown = [] }) => {
   // Determine color theme based on score

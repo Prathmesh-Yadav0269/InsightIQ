@@ -1,4 +1,4 @@
-import api, { apiRequest } from './api';
+import { apiRequest } from './api';
 
 const reportService = {
   // POST /api/reports/:datasetId/generate - Generate executive PDF report

@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowUpRight, ArrowDownRight, Minus } from 'lucide-react';
 
 const KPICard = ({ title, value, change, duration = 'from last month', trend, icon: Icon, color = 'blue' }) => {

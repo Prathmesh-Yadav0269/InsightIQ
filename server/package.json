@@ -2,6 +2,7 @@
   "name": "insightiq-server",
   "version": "0.1.0",
   "private": true,
+  "author": "Prathmesh Yadav",
   "type": "module",
   "main": "src/server.js",
   "scripts": {
@@ -24,6 +25,6 @@
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
-    "nodemon": "^3.1.2"
+    "nodemon": "^3.1.14"
   }
 }

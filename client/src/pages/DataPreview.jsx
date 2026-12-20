@@ -1,10 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
   FileSpreadsheet,
   Layers,
-  FileCheck2,
-  Trash2,
   ListFilter,
   CheckCircle2,
   ChevronRight,

@@ -48,7 +48,7 @@ export const generatePDFReport = (dataset, aiInsight, outputPath) => {
         autoFirstPage: true,
         info: {
           Title: `InsightIQ Executive Report - ${dataset.originalName || 'Dataset'}`,
-          Author: 'InsightIQ AI Operations Consultant (Prathmesh & Sakshi)',
+          Author: 'InsightIQ AI Operations Consultant (Prathmesh Yadav)',
           Subject: 'Executive Dataset Analysis & Operations Consulting Report',
           Keywords: 'InsightIQ, Operations, Business Intelligence, Data Quality, AI Insights, Executive Report'
         }
@@ -782,9 +782,9 @@ export const generatePDFReport = (dataset, aiInsight, outputPath) => {
         // Subtle divider rule
         doc.rect(pageLeft, footerY - 5, pageWidth, 0.5).fill(colors.cardBorder);
 
-        // Required Footer Text: "InsightIQ • Made by Prathmesh & Sakshi"
+        // Required Footer Text: "InsightIQ • Made by Prathmesh Yadav"
         doc.fontSize(7.5).font('Helvetica-Bold').fillColor(colors.slate500).text(
-          'InsightIQ • Made by Prathmesh & Sakshi',
+          'InsightIQ • Made by Prathmesh Yadav',
           pageLeft,
           footerY,
           { width: pageWidth - 100, lineBreak: false }

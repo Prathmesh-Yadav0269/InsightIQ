@@ -17,8 +17,8 @@ const registerValidation = [
     .withMessage('Please specify a valid email address')
     .normalizeEmail(),
   body('password')
-    .isLength({ min: 6 })
-    .withMessage('Password must be at least 6 characters long')
+    .isLength({ min: 8 })
+    .withMessage('Password must be at least 8 characters long')
 ];
 
 // Validation schema for User login

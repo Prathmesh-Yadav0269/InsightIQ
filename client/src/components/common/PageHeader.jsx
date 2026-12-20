@@ -1,5 +1,3 @@
-import React from 'react';
-
 const PageHeader = ({ title, description, actions }) => {
   return (
     <div className="flex flex-col md:flex-row md:items-center md:justify-between pb-6 mb-6 border-b border-slate-200">

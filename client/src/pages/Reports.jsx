@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { useParams, useNavigate } from 'react-router-dom';
 import {
   FileText,
   FileDown,
@@ -12,10 +12,8 @@ import {
   AlertCircle,
   AlertTriangle,
   RefreshCw,
-  ArrowRight,
   ShieldCheck,
-  BrainCircuit,
-  HardDrive
+  BrainCircuit
 } from 'lucide-react';
 
 import DashboardLayout from '../components/layout/DashboardLayout';
@@ -61,7 +59,7 @@ const Reports = () => {
             try {
               const summaryRes = await datasetService.getDatasetSummary(datasetId);
               setSelectedDataset(summaryRes.data);
-            } catch (err) {
+            } catch {
               setError('Dataset not found or access denied.');
             }
           }
@@ -106,7 +104,7 @@ const Reports = () => {
     setSuccessMessage('');
 
     try {
-      const res = await reportService.generateReport(datasetId);
+      await reportService.generateReport(datasetId);
       setSuccessMessage('Executive PDF Report generated successfully!');
       
       // Refresh reports list

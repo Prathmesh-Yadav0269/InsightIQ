@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { BrainCircuit, User, Mail, Lock, Eye, EyeOff, AlertCircle } from 'lucide-react';
 import Button from '../components/common/Button';
